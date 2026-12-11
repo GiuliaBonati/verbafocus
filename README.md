@@ -7,11 +7,58 @@
   <img src="https://img.shields.io/badge/Status-Private%20alpha-063B54?style=flat-square" alt="Private alpha" />
   <img src="https://img.shields.io/badge/Built%20with-Base44-BFCFBB?style=flat-square" alt="Built with Base44" />
   <img src="https://img.shields.io/badge/Portfolio-VerbaLab-063B54?style=flat-square" alt="VerbaLab portfolio" />
-  <p><a href="#implemented-features">Features</a> · <a href="#roadmap">Roadmap</a> · <a href="#development-approach">Development</a> · <a href="#quality-and-privacy">Quality &amp; privacy</a></p>
+  <p><a href="#product-preview">Product preview</a> · <a href="#implemented-features">Features</a> · <a href="#roadmap">Roadmap</a> · <a href="#development-approach">Development</a> · <a href="#quality-and-privacy">Quality &amp; privacy</a></p>
 </div>
 
 ---
 
+
+## Product preview
+
+*Private alpha — actual application screenshots captured during development.*
+
+### Focus & productivity
+
+![Focus workspace](screenshots/01-focus-workspace.png)
+
+Configure focus duration, work mode and personalized target-word goals.
+
+<table>
+<tr><td width="70%"><img src="screenshots/02-active-session.png" alt="Active focus session"/></td><td width="30%"><img src="screenshots/03-mini-timer.png" alt="Standalone mini timer"/></td></tr>
+<tr><td>Active session with cumulative word tracking.</td><td>Standalone mini timer with quick word-count controls.</td></tr>
+</table>
+
+### Project & workflow management
+
+![Projects and tasks](screenshots/04-projects-and-tasks.png)
+
+Organize assignments and track project-level activity.
+
+![Session history](screenshots/05-session-history.png)
+
+Review saved sessions, filter records and export CSV reports.
+
+![Internal management](screenshots/06-internal-management.png)
+
+Track time spent on internal activities without requiring word counts or language pairs.
+
+### Analytics & reporting
+
+![Dashboard in light mode](screenshots/09-dashboard-light-mode.png)
+
+Review active time, service-specific productivity and billing classification. The screenshot also demonstrates the light theme.
+
+### Personalization
+
+![General settings](screenshots/07-general-settings.png)
+
+Configure focus defaults, milestones, appearance and data export.
+
+![Audio and benchmarks](screenshots/08-audio-and-benchmarks.png)
+
+Customize audio cues and personal language-pair productivity benchmarks.
+
+[Browse all screenshots](screenshots/)
 
 ## Why VerbaFocus?
 
