@@ -1,11 +1,17 @@
-# VerbaFocus
+<div align="center">
+  <img src="assets/verbafocus-logo.svg" alt="VerbaFocus logo" width="104" />
 
-**Make every word count.**
+  <h1>VerbaFocus</h1>
+  <p><strong>Make every word count.</strong></p>
+  <p>A productivity and time-tracking application for translators, localization specialists and language professionals.</p>
+  <img src="https://img.shields.io/badge/Status-Private%20alpha-063B54?style=flat-square" alt="Private alpha" />
+  <img src="https://img.shields.io/badge/Built%20with-Base44-BFCFBB?style=flat-square" alt="Built with Base44" />
+  <img src="https://img.shields.io/badge/Portfolio-VerbaLab-063B54?style=flat-square" alt="VerbaLab portfolio" />
+  <p><a href="#implemented-features">Features</a> · <a href="#roadmap">Roadmap</a> · <a href="#development-approach">Development</a> · <a href="#quality-and-privacy">Quality &amp; privacy</a></p>
+</div>
 
-A productivity and time-tracking application designed for translators, localization specialists and language professionals.
+---
 
-**Status:** In development — private alpha  
-**Project:** VerbaLab · Giulia Bonati
 
 ## Why VerbaFocus?
 
