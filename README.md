@@ -44,6 +44,8 @@ Generic productivity tools rarely distinguish translation, post-editing, revisio
 
 The planned Pro edition will introduce client and project rates, estimated earnings in real time, optional earnings milestones and financial reports. These features are not currently available.
 
+See the full [product roadmap](ROADMAP.md) and [development changelog](CHANGELOG.md) for sprint-level progress and validation notes.
+
 ## Development approach
 
 VerbaFocus is being developed with Base44 using AI-assisted development, iterative requirements engineering, acceptance testing and synthetic test data. The project emphasizes localization-specific workflows, historical data integrity and clear separation between productivity metrics and billing metrics.
