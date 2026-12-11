@@ -50,6 +50,16 @@ See the full [product roadmap](ROADMAP.md) and [development changelog](CHANGELOG
 
 VerbaFocus is being developed with Base44 using AI-assisted development, iterative requirements engineering, acceptance testing and synthetic test data. The project emphasizes localization-specific workflows, historical data integrity and clear separation between productivity metrics and billing metrics.
 
+## Technical documentation
+
+| Document | Scope |
+| --- | --- |
+| [Product requirements](docs/product-requirements.md) | Functional requirements and business rules |
+| [Logical architecture](docs/architecture.md) | Conceptual data model and session lifecycle |
+| [User stories](docs/user-stories.md) | User needs and acceptance scenarios |
+| [Free vs Pro](docs/free-vs-pro.md) | Planned edition differentiation |
+| [Development methodology](docs/development-methodology.md) | AI-assisted development and quality practices |
+
 ## Quality and privacy
 
 The application is still in private alpha. Functional validation is ongoing, and cross-user authorization testing remains a release prerequisite. Word counts are entered manually; the application is not designed to monitor text in other applications.
