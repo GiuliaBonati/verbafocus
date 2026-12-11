@@ -60,6 +60,16 @@ VerbaFocus is being developed with Base44 using AI-assisted development, iterati
 | [Free vs Pro](docs/free-vs-pro.md) | Planned edition differentiation |
 | [Development methodology](docs/development-methodology.md) | AI-assisted development and quality practices |
 
+## Testing and quality assurance
+
+| Document | Scope |
+| --- | --- |
+| [Test strategy](testing/test-strategy.md) | Test methodology and release criteria |
+| [Acceptance tests](testing/acceptance-tests.md) | Reported functional validation results |
+| [Bug tracker](testing/bug-tracker.md) | Reported defects and resolutions |
+| [Security checklist](testing/security-checklist.md) | Authorization and release gates |
+| [Regression checklist](testing/regression-checklist.md) | Pending and recurring validation scenarios |
+
 ## Quality and privacy
 
 The application is still in private alpha. Functional validation is ongoing, and cross-user authorization testing remains a release prerequisite. Word counts are entered manually; the application is not designed to monitor text in other applications.
