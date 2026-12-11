@@ -1,0 +1,53 @@
+# VerbaFocus
+
+**Make every word count.**
+
+A productivity and time-tracking application designed for translators, localization specialists and language professionals.
+
+**Status:** In development — private alpha  
+**Project:** VerbaLab · Giulia Bonati
+
+## Why VerbaFocus?
+
+Generic productivity tools rarely distinguish translation, post-editing, revision and internal freelance operations. VerbaFocus brings focused work, language-specific productivity benchmarks and billable time tracking into one workspace.
+
+## Implemented features
+
+- Continuous Pomodoro focus and break cycles, with pause and resume.
+- Standalone mini timer and synchronized session state.
+- Manual target-word tracking and personalized productivity benchmarks.
+- Translation, post-editing, revision, hourly work and internal management modes.
+- Project and task management.
+- Billable, non-billable and unclassified time tracking.
+- Session history, dashboard and CSV export.
+- Configurable audio notifications.
+- Session editing and individual or bulk deletion.
+- Project archiving, restoration, deletion and statistics reset (final validation ongoing).
+
+## Roadmap
+
+| Milestone | Status |
+| --- | --- |
+| Continuous timer | Implemented |
+| Audio notifications | Implemented |
+| Internal management | Implemented |
+| Data management | In progress |
+| Daily and break planners | Planned |
+| Daily review and private beta | Planned |
+| VerbaFocus Pro | Planned |
+
+The planned Pro edition will introduce client and project rates, estimated earnings in real time, optional earnings milestones and financial reports. These features are not currently available.
+
+## Development approach
+
+VerbaFocus is being developed with Base44 using AI-assisted development, iterative requirements engineering, acceptance testing and synthetic test data. The project emphasizes localization-specific workflows, historical data integrity and clear separation between productivity metrics and billing metrics.
+
+## Quality and privacy
+
+The application is still in private alpha. Functional validation is ongoing, and cross-user authorization testing remains a release prerequisite. Word counts are entered manually; the application is not designed to monitor text in other applications.
+
+## About this repository
+
+This is a documentation-first portfolio repository. Application source code is not currently included. Screenshots, development notes and a case study will be added progressively. No confidential client or employer data will be published.
+
+Created by Giulia Bonati as part of VerbaLab.
